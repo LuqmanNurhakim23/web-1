@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f8f8f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: #fff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 400px;
+}
+
+.container h2 {
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.container p {
+  font-size: 14px;
+  color: #666;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  margin: 15px;
+}
+
+
+h4 {
+    margin: 20px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+label {
+  display: block;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+small {
+  display: block;
+  color: #777;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 2fr);
+  gap: 5px;
+  margin-top: 8px;
+}
+
+.radio {
+    display: flex;
+    gap: 3.5rem;
+}
+
+.days label {
+    font-size: 14px;
+  color: #333;
+}
+
+.full {  
+  flex: 1 1 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.terms {
+  margin: 15px 0;
+  font-size: 13px;
+  padding: 30 px;
+}
+
+button {
+    width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  border: none;
+  color: #fff;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}

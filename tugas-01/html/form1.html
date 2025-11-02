@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form1</title>
+    <link rel="stylesheet" href="../css/form1.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Class registration form</h2>
+        <p>please fill out the form to register for our class</p>
+        <form action="">
+            <div class="row">
+                <input type="text" placeholder="first name">
+                <input type="text" placeholder="last name">
+            </div>
+            <div class="row">
+                <input type="email" placeholder="email address">
+                <input type="tel" placeholder="phone number">
+            </div>
+            <label for="class-lvl"><strong>Class level</strong></label>
+            <select id="class-lvl" required>
+                <option value="">select your class level</option>
+                <option value="beginner">beginner</option>
+                <option value="intermediate">intermediate</option>
+                <option value="advanced">advanced</option>
+            </select>
+            <small>Please choose the appropriate level for your experience</small>
+            <div class="days">
+                <label for=""><strong>class days</strong></label>
+                <p>Please select the days you are available to attend class</p>
+                <div class="grid">
+                    <div>
+                        <label><input type="checkbox">monday</label>
+                        <label><input type="checkbox">tuesday</label>
+                        <label><input type="checkbox">wednesday</label>
+                    </div>
+                    <div>
+                        <label><input type="checkbox">thursday</label>
+                        <label><input type="checkbox">friday</label>
+                        <label><input type="checkbox">saturday</label>
+                    </div>
+                </div>
+            </div>
+            <div class="term">
+                <label for="">
+                    <input type="checkbox" required>
+                    I agree to the terms and conditions of the class registration
+                </label>
+            </div>
+            <button type="submit">Register now</button>
+        </form>
+    </div>
+</body>
+</html>

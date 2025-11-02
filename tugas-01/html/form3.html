@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form3</title>
+    <link rel="stylesheet" href="../css/form3.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Membership registration form</h2>
+        <p>please fill out the form below to become a member</p>
+        <form action="">
+            <div class="row">
+                <input type="text" placeholder="first name">
+                <input type="text" placeholder="last name">
+            </div>
+            <div class="row">
+                <input type="email" placeholder="email address">
+                <input type="tel" placeholder="phone number">
+            </div>
+            <h5>address line 1</h5>
+            <div class="row">
+                <input type="text" placeholder="enter your address line 1">
+            </div>
+            <h5>address line 2</h5>
+            <div class="row">
+                <input type="text" placeholder="enter your address line 2">
+            </div>
+            <h5>country</h5>
+            <div class="row">
+                <select name="" id="">
+                    <option value="">usa</option>
+                    <option value="">indonesia</option>
+                    <option value="">malaysia</option>
+                </select>
+            </div>
+            <h5>membership type</h5>
+            <div class="row">
+                <div class="radio">
+                    <label for=""><input type="radio">basic</label>
+                    <label for=""><input type="radio">premium</label>
+                    <label for=""><input type="radio">elite</label>
+                </div>
+            </div>
+            <h4>interest</h4>
+            <div class="days">
+                <h5>favorite sports</h5>
+                <div class="grid">
+                    <div>
+                        <label><input type="checkbox">football</label>
+                        <label><input type="checkbox">tenis</label>
+                        <label><input type="checkbox">badminton</label>
+                    </div>
+                    <div>
+                        <label><input type="checkbox">golf</label>
+                        <label><input type="checkbox">sprint</label>
+                        <label><input type="checkbox">swimming</label>
+                    </div>
+                </div>
+            </div>
+            <h5>why you want to become member</h5>
+            <div class="full">
+                <textarea placeholder="please tell why you want to join"></textarea>
+            </div>
+            <div class="term">
+                <label for="">
+                    <input type="checkbox" required>
+                    I agree to the terms and conditions
+                </label>
+            </div>
+            <button type="submit"><strong>Register now</strong></button>
+        </form>
+    </div>
+</body>
+</html>

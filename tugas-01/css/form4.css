@@ -1,0 +1,106 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color:white ;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    background-color: white;
+    margin: 40px;
+    padding: 25px 30px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+}
+
+h2 {
+    margin-top: 0;
+}
+
+p {
+    font-size: 14px;
+    color: #555;
+}
+
+.form {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 70px;
+}
+
+.checkbox {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    flex-wrap: wrap;
+    gap: 6px 15px;
+    margin-bottom: 15px;
+}
+
+.checkbox label {
+    display: flex;
+    align-items: center;
+    font-weight: normal;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+.term {
+    display: flex;
+    align-items: center;
+}
+
+.term label {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    gap: 8px;
+    text-align: left;
+}
+
+.term input {
+    width: auto;
+    margin: 0;
+}
+
+button {
+    width: 100%;
+    background-color: rgb(59, 187, 230);
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(97, 205, 241);
+}
+
